@@ -772,3 +772,7 @@ footer {
   top: -35px;
   font-size: 22px;
 }
+img {
+  -webkit-user-drag: none;
+  user-select: none;
+}
