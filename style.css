@@ -733,3 +733,42 @@ footer {
     object-position: center;
     display: block;
 }
+.cute-decor {
+  position: relative;
+  text-align: center;
+  height: 35px;
+}
+
+.bow {
+  position: absolute;
+  font-size: 30px;
+}
+
+.bow-one {
+  left: calc(50% + 65px);
+  top: -155px;
+  transform: rotate(15deg);
+}
+
+.sparkle {
+  position: absolute;
+  color: #ff75b5;
+  font-size: 25px;
+}
+
+.sparkle-one {
+  left: 20%;
+  top: -15px;
+}
+
+.sparkle-two {
+  right: 20%;
+  top: 0;
+}
+
+.butterfly {
+  position: absolute;
+  right: 12%;
+  top: -35px;
+  font-size: 22px;
+}
