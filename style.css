@@ -776,3 +776,8 @@ img {
   -webkit-user-drag: none;
   user-select: none;
 }
+.profile-picture img {
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+}
