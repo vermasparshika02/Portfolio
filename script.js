@@ -39,3 +39,8 @@ console.log(
   "color:#8b4dff;font-size:20px;font-weight:bold"
 );
 console.log("Welcome to Sparshika's little corner of the internet.");
+document.addEventListener("contextmenu", function(e) {
+  if (e.target.tagName === "IMG") {
+    e.preventDefault();
+  }
+});
